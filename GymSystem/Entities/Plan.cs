@@ -11,7 +11,7 @@ namespace GymSystem.Entities
         public bool IsActive { get; set; }
 
         #region Relationships
-        public ICollection<MemberPlans> memberPlans { get; set; } = new HashSet<MemberPlans>();
+        public ICollection<MemberShip> memberShips { get; set; } = new HashSet<MemberShip>();
         #endregion
     }
 }

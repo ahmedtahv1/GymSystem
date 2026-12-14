@@ -1,7 +1,7 @@
 ﻿
 namespace GymSystem.Entities
 {
-    public class MemberPlans:BaseEntity
+    public class MemberShip:BaseEntity
     {
 
         public int PlanID { get; set; } 
